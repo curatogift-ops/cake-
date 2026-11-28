@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Crumb & Bloom</title>
+  <meta name="description" content="Cakes, pastries, and seasonal sweets from Crumb & Bloom bakehouse." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">Crumb <span>&</span> Bloom</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-primary nav-cta" href="contact.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Menu</span>
+        <h1 class="display">What we bake this season</h1>
+        <p class="lede">Whole cakes, slices, and pastries ready to take home — or shaped for your celebration with a few days’ notice.</p>
+      </div>
+      <div class="container page-hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=1600&q=80"
+          alt="Assortment of cakes and desserts on a bakery counter"
+          width="1600"
+          height="700"
+        />
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 2rem;">
+      <div class="container">
+        <div class="menu-filters" role="tablist" aria-label="Filter menu">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="cakes">Cakes</button>
+          <button class="filter-btn" type="button" data-filter="pastries">Pastries</button>
+          <button class="filter-btn" type="button" data-filter="seasonal">Seasonal</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-item reveal" data-category="cakes">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80" alt="Berry cream cake" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Berry Bloom</h3>
+              <span class="price">$48</span>
+            </div>
+            <p>Vanilla sponge, soft cream, and a crown of seasonal berries.</p>
+          </article>
+
+          <article class="menu-item reveal reveal-delay-1" data-category="cakes">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Chocolate layer cake" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Midnight Cocoa</h3>
+              <span class="price">$52</span>
+            </div>
+            <p>Three layers of dark chocolate cake with salted caramel silk.</p>
+          </article>
+
+          <article class="menu-item reveal reveal-delay-2" data-category="cakes">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=80" alt="White celebration cake" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Cloud Layer</h3>
+              <span class="price">$58</span>
+            </div>
+            <p>Light almond cake finished with Swiss meringue buttercream.</p>
+          </article>
+
+          <article class="menu-item reveal" data-category="pastries">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Golden croissants" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Butter Croissant</h3>
+              <span class="price">$4.50</span>
+            </div>
+            <p>72-hour laminated dough, shatteringly crisp and deep golden.</p>
+          </article>
+
+          <article class="menu-item reveal reveal-delay-1" data-category="pastries">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80" alt="Chocolate dessert tart" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Dark Cocoa Tart</h3>
+              <span class="price">$7</span>
+            </div>
+            <p>Short crust filled with 70% ganache and a whisper of sea salt.</p>
+          </article>
+
+          <article class="menu-item reveal reveal-delay-2" data-category="pastries">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=800&q=80" alt="Colorful macarons" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Garden Macarons</h3>
+              <span class="price">$2.75</span>
+            </div>
+            <p>Rose, pistachio, lemon, and espresso — sold by the piece.</p>
+          </article>
+
+          <article class="menu-item reveal" data-category="seasonal">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Fruit tart with cream" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Stone Fruit Tart</h3>
+              <span class="price">$8</span>
+            </div>
+            <p>Vanilla custard, ripe peach or plum, and a thin glaze of honey.</p>
+          </article>
+
+          <article class="menu-item reveal reveal-delay-1" data-category="seasonal">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80" alt="Frosted cupcakes" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Bloom Cupcakes</h3>
+              <span class="price">$4</span>
+            </div>
+            <p>Weekly rotating flavors with soft frosting and edible flowers.</p>
+          </article>
+
+          <article class="menu-item reveal reveal-delay-2" data-category="cakes">
+            <div class="menu-item-img">
+              <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=800&q=80" alt="Cheesecake with topping" width="600" height="600" />
+            </div>
+            <div class="menu-item-meta">
+              <h3>Honey Cheesecake</h3>
+              <span class="price">$46</span>
+            </div>
+            <p>Baked cheesecake with local honey and a toasted oat crust.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container">
+        <div>
+          <h2 class="display">Need a cake for a date?</h2>
+          <p>Whole cakes need 48 hours. Wedding and large celebration cakes need a week.</p>
+        </div>
+        <a class="btn btn-light" href="contact.html">Place an order</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">Crumb <span>&</span> Bloom</a>
+          <p>A neighborhood bakehouse for cakes, pastries, and quiet celebrations.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>48 Orchard Lane</p>
+          <p>Brookhaven, NY 11719</p>
+          <p>Tue–Sun, 8am–6pm</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Say hello</h4>
+          <a href="mailto:hello@crumbandbloom.com">hello@crumbandbloom.com</a>
+          <a href="tel:+16315550148">(631) 555-0148</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> Crumb & Bloom. All rights reserved.</p>
+        <p>Baked with care, never in a rush.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

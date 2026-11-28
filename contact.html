@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Crumb & Bloom</title>
+  <meta name="description" content="Visit Crumb & Bloom or send a message for custom cake orders and catering." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">Crumb <span>&</span> Bloom</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+        <li><a class="btn btn-primary nav-cta" href="contact.html">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1 class="display">We would love to bake for you.</h1>
+        <p class="lede">Stop by the shop, call during open hours, or send a note for custom cakes and catering.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container contact-layout">
+        <div class="contact-details reveal">
+          <div class="detail">
+            <h3>Visit</h3>
+            <p>48 Orchard Lane<br />Brookhaven, NY 11719</p>
+          </div>
+          <div class="detail">
+            <h3>Call & email</h3>
+            <p><a href="tel:+16315550148">(631) 555-0148</a></p>
+            <p><a href="mailto:hello@crumbandbloom.com">hello@crumbandbloom.com</a></p>
+          </div>
+          <div class="detail">
+            <h3>Hours</h3>
+            <ul class="hours-list">
+              <li><span>Tuesday – Friday</span><span>8am – 6pm</span></li>
+              <li><span>Saturday – Sunday</span><span>8am – 5pm</span></li>
+              <li><span>Monday</span><span>Closed</span></li>
+            </ul>
+          </div>
+          <div class="detail">
+            <h3>Order notes</h3>
+            <p>Whole cakes: 48 hours notice.<br />Custom celebration cakes: 5–7 days.<br />Weddings: please inquire 3+ weeks ahead.</p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal reveal-delay-1" id="contact-form" novalidate>
+          <div class="form-success" role="status">Thank you — we received your message and will reply within one business day.</div>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@email.com" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Optional" />
+            </div>
+            <div class="field">
+              <label for="interest">I am interested in</label>
+              <select id="interest" name="interest" required>
+                <option value="">Choose one</option>
+                <option value="whole-cake">Whole cake</option>
+                <option value="custom">Custom celebration cake</option>
+                <option value="wedding">Wedding cake</option>
+                <option value="catering">Pastry catering</option>
+                <option value="other">Something else</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Flavor ideas, guest count, colors, or anything we should know…"></textarea>
+          </div>
+          <p class="form-note">This form is for inquiries. We will confirm availability and pricing by email.</p>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+
+      <div class="container">
+        <div class="map-band reveal">
+          <p>
+            Find us on Orchard Lane
+            <span>Corner shop with the soft pink awning — parking along the street.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">Crumb <span>&</span> Bloom</a>
+          <p>A neighborhood bakehouse for cakes, pastries, and quiet celebrations.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>48 Orchard Lane</p>
+          <p>Brookhaven, NY 11719</p>
+          <p>Tue–Sun, 8am–6pm</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Say hello</h4>
+          <a href="mailto:hello@crumbandbloom.com">hello@crumbandbloom.com</a>
+          <a href="tel:+16315550148">(631) 555-0148</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> Crumb & Bloom. All rights reserved.</p>
+        <p>Baked with care, never in a rush.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
